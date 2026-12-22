@@ -1,6 +1,6 @@
 # Termos de uso — SnowFall Hub
 
-Atualizados em 19/12/2026. Contato e suporte: snowfallstudio.apps@outlook.com
+Atualizados em 21/12/2026. Contato e suporte: snowfallstudio.apps@outlook.com
 
 Ao instalar ou usar o app, você concorda com estes termos.
 
@@ -10,7 +10,7 @@ Ao instalar ou usar o app, você concorda com estes termos.
 4. **Marcas e imagens.** O SnowFall Hub não é afiliado nem endossado pela Valve, Epic Games, Ubisoft, Roblox ou Microsoft. Nomes, marcas e capas pertencem aos seus donos.
 5. **Funcionamento.** Fundos animados, vídeos e imagens grandes usam mais memória e processador. Mudanças no Windows ou nas lojas de jogos podem afetar recursos. Não há promessa de que o app funcione sem falhas ou com todos os jogos.
 6. **Limites de responsabilidade.** Até onde a lei permitir, a SnowFall Studio não responde por problemas causados pelos jogos, pelas lojas de terceiros ou por uso em desacordo com estes termos. **Nada aqui retira direitos garantidos pelo Código de Defesa do Consumidor.**
-7. **Validade técnica e suporte.** A versão atual tem validade técnica até 31/12/2027, com suporte pelo e-mail acima.
+7. **Validade técnica e suporte.** A versão atual tem validade técnica até 30/04/2027, com suporte pelo e-mail acima.
 8. **Compra e reembolso.** Se o app for pago, a compra e o reembolso seguem as regras da Microsoft Store, sem prejuízo do direito de arrependimento previsto na lei.
 9. **Inteligência artificial.** O app foi criado com auxílio de inteligência artificial.
 10. **Programas adicionados por você.** O botão "+ Jogo" abre o programa que você escolher. A SnowFall Studio não verifica se ele é seguro ou legítimo.
